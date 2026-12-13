@@ -1,6 +1,6 @@
 asgiref==3.13.0
 defusedxml==0.7.1
-Django==6.1.2
+Django==6.1.4
 django-cors-headers==4.9.0
 djangorestframework==3.18.3
 et_xmlfile==2.0.0
